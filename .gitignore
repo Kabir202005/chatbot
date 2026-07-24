@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+business.db
+chroma_db/
+.streamlit/
